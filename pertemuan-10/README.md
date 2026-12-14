@@ -13,7 +13,7 @@
 ![Screenshot Praktikum 10](pertemuan-10/IMG_8160.jpeg)
 
 ### 2. Eksekusi `unittest` (`test_praktikum_10.py`)
-![Screenshot Unit Test](hasil_unittest.png)
+![Screenshot Unit Test](pertemuan-10/IMG_8161.jpeg)
 
 ---
 
