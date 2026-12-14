@@ -10,7 +10,7 @@
 ## Hasil Eksekusi Program & Unit Test
 
 ### 1. Eksekusi `praktikum_10.py`
-![Screenshot Praktikum 10](hasil_program.png)
+![Screenshot Praktikum 10](pertemuan-10/IMG_8160.jpeg)
 
 ### 2. Eksekusi `unittest` (`test_praktikum_10.py`)
 ![Screenshot Unit Test](hasil_unittest.png)
